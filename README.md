@@ -294,6 +294,6 @@ Core flows covered:
 
 # 👥 Author
 
-- **Rome Vidal**
-    - Email: `romev.dev@gmail.com`
-    - GitHub: [romevidal](https://github.com/romevidal)
+#### **Rome J. Vidal**
+- Email: `romev.dev@gmail.com`
+- GitHub: [romevidal](https://github.com/romevidal)
