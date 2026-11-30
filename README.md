@@ -281,7 +281,6 @@ Core flows covered:
 
 - Email notifications
 - Advanced filtering
-- Analytics dashboard
 - Admin dashboard
 - Full mobile accessibility
 
