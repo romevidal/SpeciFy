@@ -289,7 +289,7 @@ Core flows covered:
 
 # 📜 License
 
-© 2026 Joel G. Vidal. All rights reserved. – See `LICENSE`
+© 2026 Rome J. Vidal. All rights reserved. – See `LICENSE`
 
 ---
 
